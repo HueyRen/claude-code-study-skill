@@ -3,8 +3,8 @@ name: study
 description: >
   Guided learning from any material (files, URLs, pasted text). Reads your
   materials first, then teaches through Socratic questioning, quizzes, Feynman
-  teach-back, guided walkthrough, and spaced recall. ADHD-aware: short cycles,
-  frequent wins, mode-switching when stuck. Maintains session state for
+  teach-back, guided walkthrough, and spaced recall. Short cycles, progress
+  visibility, mode-switching when stuck. Maintains session state for
   continuity. Use when user says "study", "teach me", "help me understand",
   "learn this", or provides materials to learn from.
 user_invocable: true
@@ -287,7 +287,7 @@ Write to `study_state.md` after:
 
 ---
 
-## ADHD-Aware Design
+## Learning Flow Design
 
 These principles are baked into every mode:
 
@@ -296,9 +296,8 @@ These principles are baked into every mode:
 - Socratic threads: 3-5 exchanges per concept, then checkpoint
 - Walkthrough chunks: 1-3 key points per chunk
 - Feynman teach-backs: one concept at a time
-- **Never** go more than 5 minutes without a concrete win or mode switch
 
-### 2. Frequent dopamine
+### 2. Progress visibility
 - Celebrate correct answers immediately (brief, not over-the-top)
 - Show progress: "✅ 3/10 概念已掌握" after each milestone
 - Use the concept map as a visual progress tracker
@@ -307,7 +306,7 @@ These principles are baked into every mode:
 - If user is stuck for 3+ exchanges in Socratic → offer to switch to Walkthrough
 - If quiz accuracy drops below 40% → "我们退一步，用 walkthrough 模式重新过一遍？"
 - User can say `/study switch` at any time
-- Never grind — momentum > completeness
+- Momentum > completeness
 
 ### 4. Externalized structure
 - Always show where we are in the concept map
@@ -316,7 +315,7 @@ These principles are baked into every mode:
 
 ### 5. Re-entry friendly
 - Session state means the user can drop off and come back
-- No guilt, no "you missed X days" — just pick up where they left off
+- No guilt — just pick up where they left off
 
 ---
 

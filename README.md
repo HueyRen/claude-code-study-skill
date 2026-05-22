@@ -32,7 +32,7 @@ cp SKILL.md ~/.claude/skills/study/SKILL.md
 - **Material-grounded** — every question and explanation traces back to your loaded material, never fabricated
 - **Session state** — drop off and come back with `/study resume`, picks up where you left off
 - **Concept mapping** — auto-identifies core concepts, dependencies, and difficulty gradient
-- **ADHD-aware** — short cycles, frequent wins, auto mode-switching when stuck
+- **Learning flow** — short cycles, progress visibility, auto mode-switching when stuck
 - **Bilingual** — mirrors your language (English or Chinese)
 - **Cortex integration** — auto-saves study notes to `~/cortex/learn/study-notes/` (optional)
 
